@@ -1,7 +1,7 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
 - id: doi:10.7554/eLife.108495.4
-  title: The view-tolerance of human identity recognition depends on horizontal face
+  title: The view tolerance of human identity recognition depends on horizontal face
     information
   authors:
   - Alexia Roux-Sibilon
@@ -11,8 +11,7 @@
   - Valerie Goffaux
   publisher: eLife
   date: '2026-07-20'
-  link: https://doi.org/10.7554/eLife.108495.4
-  type: paper
+  link: https://doi.org/hcb9rn
   image: images/paper_images/ARS2025.png
   plugin: sources.py
   file: sources.yaml
